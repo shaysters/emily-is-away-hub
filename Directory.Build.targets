@@ -1,0 +1,6 @@
+<Project>
+  <!-- Keep this PC's folder names (and the Windows user name in them) out of the built DLLs. -->
+  <PropertyGroup>
+    <PathMap>$(MSBuildThisFileDirectory)=/emily-is-away-hub/</PathMap>
+  </PropertyGroup>
+</Project>

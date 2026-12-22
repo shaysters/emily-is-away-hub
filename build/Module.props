@@ -1,0 +1,20 @@
+<Project>
+  <!-- Shared by every game module: .NET 3.5 (the games' old Mono), the hub as a reference that
+       isn't copied (the hub loads the module), output to bin\EmilyIsAwayHub\Games. -->
+  <PropertyGroup>
+    <TargetFramework>net35</TargetFramework>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>$(HubOut)\Games\</OutputPath>
+    <!-- Unity 2017/2018's UnityEngine.dll facades name mscorlib 4.0, which makes MSBuild drop
+         every game reference for net35. Don't follow references' own dependencies. -->
+    <_FindDependencies>false</_FindDependencies>
+    <DefineConstants Condition="'$(DevTools)' == 'true'">$(DefineConstants);DEV_TOOLS</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net35" Version="1.0.3" PrivateAssets="all" />
+    <ProjectReference Include="$(RepoRoot)\src\EmilyIsAwayHub\EmilyIsAwayHub.csproj" Private="false" />
+    <Reference Include="BepInEx"><HintPath>$(BepInExCore)\BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(BepInExCore)\0Harmony.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

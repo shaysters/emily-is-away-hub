@@ -1,0 +1,9 @@
+{
+  "mode": "single-mod",
+  "mod": "emily-is-away-hub",
+  "title": "Emily is Away Hub Installer",
+  "registries": [
+    "github:shaysters/emily-is-away-hub"
+  ],
+  "lockRegistries": true
+}

@@ -1,0 +1,18 @@
+{
+  "manifestVersion": 1,
+  "kind": "game",
+  "id": "emily-is-away-games",
+  "name": "Emily is Away games",
+  "detect": {
+    "steam": [
+      { "appId": 417860, "dirName": "Emily is Away", "name": "Emily is Away" },
+      { "appId": 523780, "dirName": "Emily is Away Too", "name": "Emily is Away Too" },
+      { "appId": 978460, "dirName": "Emily is Away 3", "name": "Emily is Away <3" }
+    ],
+    "markers": [
+      "emily is away.exe",
+      "EmilyIsAwayToo.exe",
+      "Emily3.exe"
+    ]
+  }
+}

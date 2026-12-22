@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\..\..\build\Games.props" />
+  <Import Project="..\..\..\build\Module.props" />
+  <PropertyGroup>
+    <!-- Unity 5.6, 32-bit, old Mono. Shares speech, navigation, text and icons with the
+         Emily is Away Too module (linked below). -->
+    <AssemblyName>EmilyIsAwayHub.EmilyOnline</AssemblyName>
+    <RootNamespace>EmilyIsAwayTooAccess</RootNamespace>
+    <GameDir>$(EmilyOnlineDir)</GameDir>
+    <Managed>$(GameDir)\EmilyOnline_Data\Managed</Managed>
+    <DefineConstants>$(DefineConstants);EMILY_ONLINE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine"><HintPath>$(Managed)\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>$(Managed)\UnityEngine.UI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(Managed)\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp-firstpass"><HintPath>$(Managed)\Assembly-CSharp-firstpass.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\EmilyIsAwayToo\Speech\Tell.cs" Link="Shared\Tell.cs" />
+    <Compile Include="..\EmilyIsAwayToo\Ui.cs" Link="Shared\Ui.cs" />
+    <Compile Include="..\EmilyIsAwayToo\Navigator.cs" Link="Shared\Navigator.cs" />
+    <Compile Include="..\EmilyIsAwayToo\Icons.cs" Link="Shared\Icons.cs" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DevTools)' != 'true'">
+    <Compile Remove="OnlineTestDriver.cs" />
+  </ItemGroup>
+</Project>

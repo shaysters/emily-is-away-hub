@@ -1,0 +1,22 @@
+<Project>
+  <!-- Where the games are. Each module compiles against its own game's files. By default
+       these are the scratch copies made by tools\setup-test-games.ps1 (only read here);
+       override with -p:TestGames="..." or each *Dir property. -->
+  <PropertyGroup>
+    <RepoRoot>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..'))</RepoRoot>
+    <TestGames Condition="'$(TestGames)' == ''">$([System.IO.Path]::GetFullPath('$(RepoRoot)\..\EmilyIsAwayHub_TestGames'))</TestGames>
+    <EmilyIsAwayDir Condition="'$(EmilyIsAwayDir)' == ''">$(TestGames)\Emily is Away</EmilyIsAwayDir>
+    <EmilyIsAwayTooDir Condition="'$(EmilyIsAwayTooDir)' == ''">$(TestGames)\Emily is Away Too</EmilyIsAwayTooDir>
+    <EmilyOnlineDir Condition="'$(EmilyOnlineDir)' == ''">$(EmilyIsAwayTooDir)\EmilyOnline</EmilyOnlineDir>
+    <EmilyIsAway3Dir Condition="'$(EmilyIsAway3Dir)' == ''">$(TestGames)\Emily is Away 3</EmilyIsAway3Dir>
+    <!-- BepInEx 5.4.23.5 x86, the same in every game. -->
+    <BepInExCore Condition="'$(BepInExCore)' == ''">$(EmilyIsAwayDir)\BepInEx\core</BepInExCore>
+    <!-- The itch.io copy of Emily is Away (Unity 4.6): the hub and the Emily is Away module are
+         built against its single UnityEngine.dll, which the newer Unity versions forward. -->
+    <Unity46Dir Condition="'$(Unity46Dir)' == ''">$(RepoRoot)\lib\unity-4.6</Unity46Dir>
+    <HubOut>$(RepoRoot)\bin\EmilyIsAwayHub</HubOut>
+    <!-- Test drivers are in the dev repo only (off in the public repo, where they're absent);
+         release builds pass -p:DevTools=false. -->
+    <DevTools Condition="'$(DevTools)' == '' And Exists('$(RepoRoot)\src\EmilyIsAwayHub\Dev\HubDev.cs')">true</DevTools>
+  </PropertyGroup>
+</Project>

@@ -1,5 +1,9 @@
 # Changelog
 
+## Installer fix, 2026-12-23
+
+- The installer refused to install the hub, saying the games aren't supported on Windows. It works now, and so do installers you already downloaded: run yours again. The mod itself is still 2.0.0.
+
 ## 2.0.0
 
 Emily is Away Hub is one mod for all three Emily is Away games. It replaces Emily is Away Access 1.0.2, Emily is Away Too Access 1.0.4 (with Emily Online Access) and Emily is Away 3 Access 1.0.1, and reads everything exactly as they did.

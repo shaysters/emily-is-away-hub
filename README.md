@@ -7,7 +7,7 @@ It reads every chat message, the reply choices, what your character types (and e
 Emily is Away Hub replaces the three separate mods: Emily is Away Access, Emily is Away Too Access (with Emily Online Access) and Emily is Away 3 Access.
 
 - Join the Discord to chat, get help or report problems: <https://discord.gg/KNDXhztGGK>
-- Support Shaysters on Ko-fi: <https://ko-fi.com/shaysters>
+- Support Shaysters on Patreon: <https://patreon.com/ShayMods626>
 
 Version 2.0.0. See [CHANGELOG.md](CHANGELOG.md) for what has changed.
 

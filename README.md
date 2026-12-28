@@ -23,7 +23,7 @@ Version 2.0.0. See [CHANGELOG.md](CHANGELOG.md) for what has changed.
 
 1. Close the game if it's running.
 2. Download **EmilyIsAwayHubInstaller.exe** from the [latest release](https://github.com/shaysters/emily-is-away-hub/releases/latest).
-3. Run it. It finds your Steam copies of the three games by itself. Choose the game to install into. If it can't find one, use the Browse button next to the game folder and choose the folder that contains the game's program: `emily is away.exe`, `EmilyIsAwayToo.exe` or `Emily3.exe`.
+3. Run it. It finds the three games by itself, from Steam, the itch app, Epic, GOG, the Xbox app or another store, and also if you unpacked them in your Downloads, Desktop or Documents folder or in a folder called Games. Choose the game to install into. If it can't find one, use the Browse button next to the game folder and choose the folder that contains the game's program: `emily is away.exe`, `EmilyIsAwayToo.exe` or `Emily3.exe`.
 4. Choose **Install**. The installer also installs BepInEx, the mod loader the mod needs (in Emily is Away Too, a second time in its `EmilyOnline` folder for Emily Online). It removes the old mod for that game if it's there.
 5. Start the game from Steam as usual. The mod says "Emily is Away Hub 2.0 loaded".
 
@@ -37,7 +37,7 @@ If the installer won't start and mentions `VCRUNTIME140.dll`, install the [Micro
 
 ### Copies from itch.io
 
-For a copy from itch.io, use the installer's Browse button and choose the folder you unzipped the game into. If you use the itch app, the game is in a folder named after it inside `%APPDATA%\itch\apps` (typing `%APPDATA%` in File Explorer's address bar takes you to your AppData\Roaming folder).
+The installer finds copies from the itch app, and zips you unpacked in your Downloads, Desktop or Documents folder or in a folder called Games. For a copy anywhere else, use the Browse button and choose the folder you unzipped the game into. If you use the itch app, the game is usually in a folder named after it inside `%APPDATA%\itch\apps` (typing `%APPDATA%` in File Explorer's address bar takes you to your AppData\Roaming folder).
 
 The itch.io copy of Emily is Away is version 1.1 of the game, from before the Steam version added the last twelve secret buddy icons and Steam achievements. Without Steam there are no achievements to announce; everything else is the same.
 

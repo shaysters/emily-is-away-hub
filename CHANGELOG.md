@@ -1,5 +1,9 @@
 # Changelog
 
+## Installer update, 2026-12-28
+
+- The installer now finds the game by itself from any store: Steam, the itch app, Epic, GOG, the Xbox app and others, and copies unpacked in Downloads, Desktop, Documents or a folder called Games. If you already have the installer, it offers to update itself the next time you run it. The mod itself hasn't changed.
+
 ## Installer fix, 2026-12-23
 
 - The installer refused to install the hub, saying the games aren't supported on Windows. It works now, and so do installers you already downloaded: run yours again. The mod itself is still 2.0.0.

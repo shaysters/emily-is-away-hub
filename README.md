@@ -121,7 +121,8 @@ Emily Online is a real instant messenger for chatting with your Steam friends wh
 The game is a fake web browser showing Facenook, the game's 2008 Facebook. Chats happen in the chat bar at the bottom, like Facebook chat in 2008.
 
 - **Pages:** when a page finishes loading you hear its name and then the page from the top.
-  - Up and Down: move through it one item at a time: text, links, buttons, text boxes and described pictures, the way a screen reader's browse mode works.
+  - Down: next item, the way a screen reader's browse mode works. Items are text, links, buttons, text boxes and described pictures.
+  - Up: previous item.
   - Enter: press a link or button.
 - **Signing up:** type a username, first and last name, or use the Randomize links. The birthday is two drop-down lists: press Enter on one, pick from the list. Then pick a profile picture; each one is described.
 - **Pop-ups:** friend requests, photos, events and the other pop-ups are read when they open, and the arrow keys stay inside them. Escape closes one.
@@ -137,16 +138,25 @@ New Steam achievements are announced in every game, since Steam only shows them 
 
 | Key | Where | What it does |
 |---|---|---|
-| Up and Down | Windows, menus and pages | Move between the controls, or read a page item by item. In Emily is Away, Tab and Shift+Tab too. |
-| Home and End | Windows, menus and pages | Jump to the first or last control, or the top or bottom of a page. |
+| Up | Windows, menus and pages | Previous control, or previous item on a page. |
+| Down | Windows, menus and pages | Next control, or next item on a page. |
+| Shift+Tab | Windows, Emily is Away | Previous control, the same as Up. |
+| Tab | Windows, Emily is Away | Next control, the same as Down. |
+| Home | Windows, menus and pages | Jump to the first control, or the top of a page. |
+| End | Windows, menus and pages | Jump to the last control, or the bottom of a page. |
 | Enter or Space | Windows, menus and pages | Press the focused control or link. |
-| Left and Right | Sliders | Change the value. In the <3 photo viewer, the previous or next photo. |
-| 1, 2, 3 | Chat | Pick a reply (the game's own keys). |
+| Left | Sliders | Lower the value. In the <3 photo viewer, the previous photo. |
+| Right | Sliders | Raise the value. In the <3 photo viewer, the next photo. |
+| 1 | Chat | Pick the first reply (the game's own key). |
+| 2 | Chat | Pick the second reply (the game's own key). |
+| 3 | Chat | Pick the third reply (the game's own key). |
 | Any key | Chat | Type your reply, one letter per key press (the game's own keys). |
 | Enter | Chat | Send your reply when it's ready (the game's own key). |
 | Tab | Chat, Too and <3 | Switch chats, or open the chat that's waiting. |
-| Page Up and Page Down | Chat | Read the previous or next chat line. |
-| Ctrl+Home and Ctrl+End | Chat | Read the first or latest chat line. |
+| Page Up | Chat | Read the previous chat line. |
+| Page Down | Chat | Read the next chat line. |
+| Ctrl+Home | Chat | Read the first chat line. |
+| Ctrl+End | Chat | Read the latest chat line. |
 | c | Chat | Repeat the reply choices. |
 | i | Chat | Open your buddy's profile. |
 | b | Chat, Emily is Away | Describe your buddy icon and your buddy's icon. |
@@ -162,7 +172,8 @@ New Steam achievements are announced in every game, since Steam only shows them 
 While a reply or post is being typed (from picking it until it's sent), or while you're in a text box, every key types and the mod's letter keys stay quiet. To use one then, hold Ctrl:
 
 - Ctrl with any of the mod's letters, such as Ctrl+c or Ctrl+r: what that letter does in the table above.
-- Ctrl+Up and Ctrl+Down: what Up and Down do.
+- Ctrl+Up: what Up does.
+- Ctrl+Down: what Down does.
 
 These always read the chat, and don't type a letter:
 
@@ -177,12 +188,17 @@ In Emily Online the message box has the keyboard, so the mod's letter keys go wi
 
 | Key | Where | What it does |
 |---|---|---|
-| Up and Down, Home and End | Emily Online | Move through the buddy list and the window's controls. |
+| Up | Emily Online | Previous buddy in the list, or previous control in the window. |
+| Down | Emily Online | Next buddy in the list, or next control in the window. |
+| Home | Emily Online | First buddy or control. |
+| End | Emily Online | Last buddy or control. |
 | Enter | Buddy list | Open a chat with the buddy. |
 | Any key | Message box | Type your message; each letter is read. |
 | Enter | Message box | Send the message (the game's own key). |
-| Page Up and Page Down | Chat | Read the previous or next line of the chat. |
-| Ctrl+Home and Ctrl+End | Chat | Read the first or latest line. |
+| Page Up | Chat | Read the previous line of the chat. |
+| Page Down | Chat | Read the next line of the chat. |
+| Ctrl+Home | Chat | Read the first line. |
+| Ctrl+End | Chat | Read the latest line. |
 | Ctrl+w | Chat | Who you're chatting with, their status, and what you've typed so far. |
 | Ctrl+i | Chat | Open your buddy's profile. |
 | Ctrl+r | Emily Online | Repeat the last thing the mod said. |
@@ -195,7 +211,8 @@ Outside the message box, the same keys work without Ctrl.
 
 Press **m** anywhere in the game, or **Ctrl+m** while you're typing, to open the settings.
 
-- Up and Down: move.
+- Up: previous setting.
+- Down: next setting.
 - Enter, Space, Left or Right: change a setting.
 - Escape or **m**: close the list.
 

@@ -250,6 +250,8 @@ This project was developed by [Shaysters](https://github.com/shaysters). A lot o
 
 Emily is Away, Emily is Away Too and Emily is Away <3 are made by Kyle Seeley. This mod isn't affiliated with or endorsed by Kyle Seeley.
 
+The mod is under the [MIT license](https://github.com/shaysters/emily-is-away-hub/blob/main/LICENSE): you may use, change and share it, as long as the copyright notice and the license stay with it. Parts made by other people, such as Prism, keep their own licenses.
+
 ## For developers
 
 Build instructions and how the mod works are in [DEVELOPING.md](https://github.com/shaysters/emily-is-away-hub/blob/main/DEVELOPING.md).

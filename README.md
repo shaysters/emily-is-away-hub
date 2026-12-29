@@ -120,7 +120,9 @@ Emily Online is a real instant messenger for chatting with your Steam friends wh
 
 The game is a fake web browser showing Facenook, the game's 2008 Facebook. Chats happen in the chat bar at the bottom, like Facebook chat in 2008.
 
-- **Pages:** when a page finishes loading you hear its name and then the page from the top. Up and Down move through it one item at a time: text, links, buttons, text boxes and described pictures, the way a screen reader's browse mode works. Enter presses a link or button.
+- **Pages:** when a page finishes loading you hear its name and then the page from the top.
+  - Up and Down: move through it one item at a time: text, links, buttons, text boxes and described pictures, the way a screen reader's browse mode works.
+  - Enter: press a link or button.
 - **Signing up:** type a username, first and last name, or use the Randomize links. The birthday is two drop-down lists: press Enter on one, pick from the list. Then pick a profile picture; each one is described.
 - **Pop-ups:** friend requests, photos, events and the other pop-ups are read when they open, and the arrow keys stay inside them. Escape closes one.
 - **Photos and profile pictures:** every photo is described, with its caption and who's in it. In the photo viewer, Left and Right go to the previous and next photo.
@@ -157,7 +159,17 @@ New Steam achievements are announced in every game, since Steam only shows them 
 | h | Everywhere | Hear the list of keys for this game. |
 | m | Everywhere | Open or close the mod's settings. |
 
-While a reply or post is being typed (from picking it until it's sent), or while you're in a text box, every key types and the mod's letter keys stay quiet. To use one then, hold Ctrl: Ctrl+c, Ctrl+r, Ctrl+h, Ctrl+m and the others work, and so do Ctrl with Up and Down. Page Up, Page Down, Ctrl+Home and Ctrl+End always read the chat, and don't type a letter.
+While a reply or post is being typed (from picking it until it's sent), or while you're in a text box, every key types and the mod's letter keys stay quiet. To use one then, hold Ctrl:
+
+- Ctrl with any of the mod's letters, such as Ctrl+c or Ctrl+r: what that letter does in the table above.
+- Ctrl+Up and Ctrl+Down: what Up and Down do.
+
+These always read the chat, and don't type a letter:
+
+- Page Up
+- Page Down
+- Ctrl+Home
+- Ctrl+End
 
 Keys that belong to your screen reader or Windows never type your reply: the NVDA key (Insert or Caps Lock), Shift, Ctrl, Alt, the Windows key, Escape, Tab and the F keys.
 
@@ -181,7 +193,13 @@ Outside the message box, the same keys work without Ctrl.
 
 ## Settings
 
-Press **m** anywhere in the game, or **Ctrl+m** while you're typing. Use Up and Down to move. Enter, Space, Left or Right changes a setting. Escape or **m** closes the list. While the list is open your keys don't type into your reply or pick a choice; in Emily is Away Too and <3 the game is paused too (reply timers stop). Changes are saved immediately.
+Press **m** anywhere in the game, or **Ctrl+m** while you're typing, to open the settings.
+
+- Up and Down: move.
+- Enter, Space, Left or Right: change a setting.
+- Escape or **m**: close the list.
+
+While the list is open your keys don't type into your reply or pick a choice; in Emily is Away Too and <3 the game is paused too (reply timers stop). Changes are saved immediately.
 
 Each game has its own list. The lists for Emily is Away, Emily is Away Too and <3 end with:
 
